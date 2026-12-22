@@ -1,0 +1,6 @@
+streamlit>=1.38,<2
+bcrypt>=4.2
+chromadb>=0.5
+sentence-transformers>=3.0
+pypdf>=5.0
+requests>=2.32
